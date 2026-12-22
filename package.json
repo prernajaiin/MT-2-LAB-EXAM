@@ -1,0 +1,9 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "main": "expressApp.js",
+  "type": "module",
+  "scripts": {
+    "start": "node expressApp.js"
+  }
+}

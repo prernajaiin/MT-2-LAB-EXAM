@@ -1,0 +1,1 @@
+Save your Postman and MongoDB output screenshots in this folder.
